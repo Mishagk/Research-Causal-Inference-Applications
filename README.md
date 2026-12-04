@@ -17,3 +17,13 @@ To be aware of: The datasets used in the notebook are open public datasets, no r
 | `lalonde_cps_controls.csv` | **LaLonde CPS Observational Controls** | [NBER Dehejia-Wahba Data](https://users.nber.org/~rdehejia/data/.nswdata2.html) | LaLonde, R. J. (1986). Evaluating the Econometric Evaluations of Training Programs with Experimental Data. *American Economic Review*, 76(4), 604–620. <br>*(Processed subset: Dehejia, R. H., & Wahba, S. (1999). Causal Effects in Nonexperimental Studies. JASA, 94(448), 1053–1062.)* |
 | `lalonde_nsw_rct.csv` | **LaLonde National Supported Work (NSW)** | [NBER Dehejia-Wahba Data](https://users.nber.org/~rdehejia/data/.nswdata2.html) | LaLonde, R. J. (1986). Evaluating the Econometric Evaluations of Training Programs with Experimental Data. *American Economic Review*, 76(4), 604–620. |
 | `mpdta_staggered_did.csv` | **County Teen Employment (`mpdta`)** | [`did` R Package Docs](https://bcallaway11.github.io/did/reference/mpdta.html) | Callaway, B., & Sant'Anna, P. H. C. (2021). Difference-in-Differences with Multiple Time Periods. *Journal of Econometrics*, 225(2), 200–230. https://doi.org |
+
+---
+
+Some example output from the notebooks to understand each analysis dataset, study and modelling approach applied. In some cases like explained to explore and learn the approaches, some simulations were introduced as datasets to be used.
+
+### Effect of a difference causal:
+<img width="945" height="371" alt="image" src="https://github.com/user-attachments/assets/d0b7a25f-58b1-4a44-a6c4-d09f7450f185" />
+
+### Difference in difference methods:
+<img width="1548" height="419" alt="image" src="https://github.com/user-attachments/assets/ba768056-c074-4d19-8a1a-ab2b713d7b37" />
